@@ -1,105 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>VISHU! | My Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100d">
+  <meta name="description" content="Vishesh — a curious developer exploring AI, code and creative technology.">
+  <title>VISHU® — Creative Developer & Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-		
-<header class = "hero">
-	<p class = "eyebrow">WELCOME TO MY LITTLE CORNER</p>
-	<h2>I'm <span>VISHU!</span></h2>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
-        <p class="hero-description">
-            Adventurer!
-        </p>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Vishu home">VISHU<span>®</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Selected work</a>
+      <a href="#playground">Playground</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="availability" href="#contact"><span class="availability-dot"></span> OPEN TO IDEAS</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
 
-        <a href="#about" class="explore-btn">Welcome to my world ↓</a>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="particle-field" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="eyebrow-line"></span> INDEPENDENT MIND · CONSTANTLY EXPLORING</p>
+        <h1 id="hero-title" class="hero-title">
+          <span class="title-line reveal">MAKING</span>
+          <span class="title-line title-outline reveal">SENSE OF</span>
+          <span class="title-line title-accent reveal">WHAT'S</span>
+          <span class="title-line reveal">POSSIBLE<span class="title-period">.</span></span>
+        </h1>
+        <div class="hero-bottom reveal">
+          <p class="hero-intro">Hey, I'm Vishesh — a developer in progress, curious about AI, creative technology and the things we can build with them.</p>
+          <a class="round-link magnetic" href="#work" aria-label="Explore selected work"><span>↓</span></a>
+        </div>
+      </div>
+      <div class="art-stage" aria-label="Interactive abstract artwork">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+        <div class="art-disc disc-back"></div>
+        <div class="art-disc disc-front"></div>
+        <div class="art-block"></div>
+        <div class="art-caption"><span>FIG. 001</span><span>FORM / MOTION / ENERGY</span></div>
+      </div>
+      <div class="hero-index"><span>INDIA</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-</header>
+    <section class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track">
+        <span>BUILD</span><i>✳</i><span>EXPERIMENT</span><i>✳</i><span>LEARN</span><i>✳</i><span>REPEAT</span><i>✳</i>
+        <span>BUILD</span><i>✳</i><span>EXPERIMENT</span><i>✳</i><span>LEARN</span><i>✳</i><span>REPEAT</span><i>✳</i>
+      </div>
+    </section>
 
-        <section id="about" class="about section-container">
+    <section class="about section-pad" id="about">
+      <div class="section-kicker reveal"><span>01 / A LITTLE ABOUT ME</span><span>THE HUMAN BEHIND THE SCREEN</span></div>
+      <div class="about-layout">
+        <h2 class="section-title reveal">Curiosity<br>is my <em>starting</em><br>point<span class="orange">.</span></h2>
+        <div class="about-body reveal">
+          <p class="large-copy">I like understanding how things work — then taking them apart, experimenting and building something of my own.</p>
+          <p>I'm currently exploring Python, AI/ML and document intelligence. Outside of code, you'll find me interested in 3D environments, motorsports, design and the small details that make an experience memorable.</p>
+          <a class="text-link magnetic" href="https://github.com/vishesh-arrays" target="_blank" rel="noreferrer">MORE ON GITHUB <span>↗</span></a>
+        </div>
+      </div>
+      <div class="about-art reveal" aria-hidden="true">
+        <div class="about-art-label">A STUDY IN CONTRAST</div>
+        <div class="about-shape shape-a"></div><div class="about-shape shape-b"></div><div class="about-shape shape-c"></div>
+        <span class="about-art-number">V / 26</span>
+      </div>
+    </section>
 
-            <div class="section-heading">
-                <p class="eyebrow">And here we go!</p>
-                <h2>About <span>Me.</span></h2>
-            </div>
+    <section class="work section-pad" id="work">
+      <div class="section-kicker reveal"><span>02 / SELECTED WORK</span><span>THINGS I'VE BEEN BUILDING</span></div>
+      <div class="work-heading reveal"><h2 class="section-title">Curiosity,<br>made <em>tangible</em><span class="orange">.</span></h2><p>Experiments, tools and ideas taking shape. A work in progress — just like me.</p></div>
+      <div class="project-list">
+        <a class="project-card project-featured tilt-card reveal" href="https://github.com/vishesh-arrays/SCRIBE-AI" target="_blank" rel="noreferrer">
+          <div class="project-visual scribe-visual"><div class="scribe-sheet"><span>SCRIBE</span><b>01</b><i></i><i></i><i></i><i></i></div><div class="scribe-orbit"></div><span class="visual-note">DOCUMENTS → STRUCTURE</span></div>
+          <div class="project-meta"><span>01 / OPEN SOURCE · OCR</span><span>PYTHON</span></div>
+          <div class="project-title-row"><h3>SCRIBE AI</h3><span class="project-arrow">↗</span></div>
+          <p>Exploring document intelligence, OCR pipelines and the path from messy pages to searchable knowledge.</p>
+        </a>
+        <article class="project-card tilt-card reveal">
+          <div class="project-visual docu-visual"><div class="docu-window"><div class="window-top"><i></i><i></i><i></i></div><div class="window-lines"><b></b><i></i><i></i><i></i><span></span></div></div><div class="docu-orb"></div><span class="visual-note">ASK · RETRIEVE · UNDERSTAND</span></div>
+          <div class="project-meta"><span>02 / PERSONAL PROJECT</span><span>RAG · LOCAL AI</span></div>
+          <div class="project-title-row"><h3>DOCUMIND AI</h3><span class="project-arrow">✳</span></div>
+          <p>A local-first exploration of retrieval-augmented generation, document search and useful AI workflows.</p>
+        </article>
+      </div>
+    </section>
 
-            <div class="about-card">
+    <section class="playground section-pad" id="playground">
+      <div class="section-kicker reveal"><span>03 / THE PLAYGROUND</span><span>INTERESTS & SIDE QUESTS</span></div>
+      <h2 class="section-title reveal">A few tabs<br>always <em>open</em><span class="orange">.</span></h2>
+      <div class="interest-grid">
+        <div class="interest-item reveal"><span class="interest-no">01</span><h3>Artificial<br>Intelligence</h3><span class="interest-symbol">◎</span><p>Models, machine learning and making tools more useful.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">02</span><h3>Creative<br>Technology</h3><span class="interest-symbol">⌘</span><p>Code as a medium for visuals, interaction and ideas.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">03</span><h3>3D &<br>Environments</h3><span class="interest-symbol">◉</span><p>Digital spaces, materials, light and atmosphere.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">04</span><h3>Motorsport<br>& Machines</h3><span class="interest-symbol">↗</span><p>Racing culture, engineering and mechanical design.</p></div>
+      </div>
+    </section>
 
-                <div class="about-text">
-                    <h3>Hey, I'm Vishesh!</h3>
-
-                    <p>
-                        I'm a curious learner interested in programming,
-                        technology, cars, financial markets and understanding
-                        how people think. I enjoy creating things and learning something new
-                        every day.
-                    </p>
-                </div>
-
-                <div class="car-image">
-                    <img
-                        src="https://media.carvia.com/Porsche%20GT3%20Frontansicht-1920x998.webp"
-                        alt="Porsche GT3"
-                    >
-                    <span>One of my dream car XD.</span>
-                </div>
-
-            </div>
-
-        </section>
-	
-	<section class= "hobbies section-container">
-		<div class="section-heading">
-                <p class="eyebrow">THINGS I LIKE...</p>
-                <h2>My <span>Interests.</span></h2>
-            </div>
-			<div class = "hobbies-grid">
-				<article class = "hobby-card">
-					<span class = "hobby-number">01</span>
-					<h3>Programming</h3>
-					<p>Python, coding, working on basic ML algorithms right now and exploring technology.</p>
-				</article>
- 
-                <article class="hobby-card">
-                    <span class="hobby-number">02</span>
-                    <h3>Financial Markets</h3>
-                    <p>Stock markets, trading and business.</p>
-                </article>
-
-				<article class="hobby-card">
-                    <span class="hobby-number">03</span>
-                    <h3>3D Rendering</h3>
-                    <p>3Dmodel redering and  environments.</p>
-                </article>
-
-                <article class="hobby-card">
-                    <span class="hobby-number">04</span>
-                    <h3>Cars</h3>
-                    <p>Formula 1, nascar racing, moto GP, and almost all kind of motorsports.</p>
-                </article>
-				
-                <article class="hobby-card">
-                    <span class="hobby-number">05</span>
-                    <h3>Poetry</h3>
-                    <p>Romantic, sorrowness of life, creative writing.</p>
-                </article>
-				<article class="hobby-card">
-                    <span class="hobby-number">06</span>
-                    <h3>Gaming</h3>
-                    <p>Video games, especially keyboard and mouse.</p>
-                </article>
-			</div>
-	</section>	
+    <section class="contact section-pad" id="contact">
+      <div class="section-kicker reveal"><span>04 / YOUR TURN</span><span>LET'S CONNECT</span></div>
+      <p class="contact-overline reveal">HAVE A THOUGHT, IDEA OR JUST WANT TO SAY HI?</p>
+      <h2 class="contact-title reveal">LET'S MAKE<br><span>SOMETHING</span><br>MATTER<span class="orange">.</span></h2>
+      <a class="contact-link magnetic reveal" href="https://github.com/vishesh-arrays" target="_blank" rel="noreferrer">FIND ME ON GITHUB <span>↗</span></a>
+      <footer><a class="brand" href="#top">VISHU<span>®</span></a><span>DESIGNED TO KEEP EXPLORING · 2026</span><a href="#top">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
 </body>
-
 </html>
