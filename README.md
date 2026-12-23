@@ -2,7 +2,7 @@
 
 An experimental personal portfolio built around interactive motion, abstract artwork and a bold orange, yellow and near-black visual identity.
 
-The site is a creative space for my projects, experiments and interests — combining a developer portfolio with the feel of a digital art experience.
+The site is a small creative space for my projects, experiments and interests — combining a developer portfolio with the feel of a digital art experience.
 
 ## ✳ Design direction
 
