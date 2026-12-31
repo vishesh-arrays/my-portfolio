@@ -24,7 +24,6 @@ nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => 
 
 const revealItems = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window && !reduceMotion) {
-  document.documentElement.classList.add("reveal-ready");
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
       if(entry.isIntersecting){
