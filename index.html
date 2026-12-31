@@ -37,24 +37,20 @@
       <div class="hero-copy">
         <p class="eyebrow reveal"><span class="eyebrow-line"></span> INDEPENDENT MIND · CONSTANTLY EXPLORING</p>
         <h1 id="hero-title" class="hero-title">
-          <span class="title-line reveal">MAKING</span>
-          <span class="title-line title-outline reveal">SENSE OF</span>
-          <span class="title-line title-accent reveal">WHAT'S</span>
-          <span class="title-line reveal">POSSIBLE<span class="title-period">.</span></span>
+          <span class="title-line heading-fade reveal">MAKING</span>
+          <span class="title-line title-outline heading-fade reveal">SENSE OF</span>
+          <span class="title-line title-accent heading-fade reveal">WHAT'S</span>
+          <span class="title-line heading-fade reveal">POSSIBLE<span class="title-period">.</span></span>
         </h1>
         <div class="hero-bottom reveal">
           <p class="hero-intro">Hey, I'm Vishesh — a developer in progress, curious about AI, creative technology and the things we can build with them.</p>
           <a class="round-link magnetic" href="#work" aria-label="Explore selected work"><span>↓</span></a>
         </div>
       </div>
-      <div class="art-stage" aria-label="Interactive abstract artwork">
-        <div class="art-orbit orbit-one"></div>
-        <div class="art-orbit orbit-two"></div>
-        <div class="art-sun"></div>
-        <div class="art-disc disc-back"></div>
-        <div class="art-disc disc-front"></div>
-        <div class="art-block"></div>
-        <div class="art-caption"><span>FIG. 001</span><span>FORM / MOTION / ENERGY</span></div>
+      <div class="ferrofluid-stage" role="img" aria-label="Abstract animated ferrofluid sculpture">
+        <div class="fluid-field"></div><div class="fluid-pool"></div>
+        <div class="fluid-spike spike-a"></div><div class="fluid-spike spike-b"></div><div class="fluid-spike spike-c"></div><div class="fluid-spike spike-d"></div>
+        <div class="fluid-orbit"></div><div class="fluid-caption"><span>FIG. 001</span><span>MAGNETIC / FLUID / FORM</span></div>
       </div>
       <div class="hero-index"><span>INDIA</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
@@ -69,7 +65,7 @@
     <section class="about section-pad" id="about">
       <div class="section-kicker reveal"><span>01 / A LITTLE ABOUT ME</span><span>THE HUMAN BEHIND THE SCREEN</span></div>
       <div class="about-layout">
-        <h2 class="section-title reveal">Curiosity<br>is my <em>starting</em><br>point<span class="orange">.</span></h2>
+        <h2 class="section-title heading-fade reveal">Curiosity<br>is my <em>starting</em><br>point<span class="orange">.</span></h2>
         <div class="about-body reveal">
           <p class="large-copy">I like understanding how things work — then taking them apart, experimenting and building something of my own.</p>
           <p>I'm currently exploring Python, AI/ML and document intelligence. Outside of code, you'll find me interested in 3D environments, motorsports, design and the small details that make an experience memorable.</p>
@@ -86,46 +82,40 @@
     <section class="work section-pad" id="work">
       <div class="section-kicker reveal"><span>02 / SELECTED WORK</span><span>THINGS I'VE BEEN BUILDING</span></div>
       <div class="work-heading reveal"><h2 class="section-title">Curiosity,<br>made <em>tangible</em><span class="orange">.</span></h2><p>Experiments, tools and ideas taking shape. A work in progress — just like me.</p></div>
-      <div class="project-list">
-        <article class="project-card project-featured tilt-card reveal">
-          <div class="project-visual experiments-visual">
-            <div class="experiment-glow"></div>
-            <div class="experiment-ring ring-a"></div>
-            <div class="experiment-ring ring-b"></div>
-            <div class="experiment-core"></div>
-            <span class="experiment-tag tag-one">MOTION</span>
-            <span class="experiment-tag tag-two">WEBGPU</span>
-            <span class="experiment-tag tag-three">INTERACTION</span>
-            <span class="visual-note">10 STUDIES · ONE PLAYGROUND</span>
-          </div>
-          <div class="project-meta"><span>01 / CREATIVE DEVELOPMENT</span><span>REACT · MOTION · WEBGPU</span></div>
-          <div class="project-title-row"><h3>INTERACTIVE EXPERIMENTS</h3><span class="project-arrow">✳</span></div>
-          <p>A collection of ten explorations: Swarm Cursor, Aurora, Text Animations, Interactive Cards, Magnetic Motion, Halftone Reveal, Ferrofluid, WebGPU Ripple, Interactive Dashboard and Signal Orb.</p>
-        </article>
-        <a class="project-card tilt-card reveal" href="https://github.com/vishesh-arrays/DocuMind-AI" target="_blank" rel="noreferrer">
-          <div class="project-visual docu-visual"><div class="docu-window"><div class="window-top"><i></i><i></i><i></i></div><div class="window-lines"><b></b><i></i><i></i><i></i><span></span></div></div><div class="docu-orb"></div><span class="visual-note">ASK · RETRIEVE · UNDERSTAND</span></div>
-          <div class="project-meta"><span>02 / PERSONAL PROJECT</span><span>RAG · LOCAL AI</span></div>
-          <div class="project-title-row"><h3>DOCUMIND AI</h3><span class="project-arrow">✳</span></div>
-          <p>A local-first exploration of retrieval-augmented generation, document search and useful AI workflows.</p>
-        </a>
+      <div class="project-list project-list-three">
+        <article class="project-card flip-card reveal" tabindex="0" aria-label="Interactive Experiments. Focus or hover to reveal details."><div class="flip-card-inner">
+          <div class="project-card-face project-card-front"><div class="project-visual experiments-visual"><div class="experiment-glow"></div><div class="experiment-ring ring-a"></div><div class="experiment-ring ring-b"></div><div class="experiment-core"></div><span class="experiment-tag tag-one">MOTION</span><span class="experiment-tag tag-two">WEBGPU</span><span class="experiment-tag tag-three">INTERACTION</span><span class="visual-note">10 STUDIES · ONE PLAYGROUND</span></div>
+            <div class="project-meta"><span>01 / CREATIVE DEVELOPMENT</span><span>REACT · MOTION · WEBGPU</span></div><div class="project-title-row"><h3 class="heading-fade">INTERACTIVE EXPERIMENTS</h3><span class="project-arrow">↗</span></div><p>Ten interactive studies exploring motion, visuals, creative coding and browser-based graphics.</p><span class="flip-hint">HOVER TO TURN ↻</span></div>
+          <div class="project-card-face project-card-back"><span class="back-index">01 — PLAYGROUND</span><h3>Made to be explored.</h3><p>Swarm Cursor, Aurora, Blur Text, 3D Cards, Magnetic Motion, Halftone Reveal, Ferrofluid, WebGPU Ripple, Dashboard and Signal Orb.</p><div class="back-tags"><span>REACT</span><span>CSS</span><span>WEBGPU</span><span>INTERACTION</span></div><span class="back-bottom">EXPERIMENTS OVER PERFECTION <b>✳</b></span></div>
+        </div></article>
+        <a class="project-card flip-card reveal" href="https://github.com/vishesh-arrays/HOW_i_LEARNT_PYTHON" target="_blank" rel="noreferrer" aria-label="Open Python learning repository on GitHub"><div class="flip-card-inner">
+          <div class="project-card-face project-card-front"><div class="project-visual python-visual"><div class="python-grid"></div><div class="python-mark">Py<span>.</span></div><div class="python-code code-a">def keep_learning():</div><div class="python-code code-b">build() · break() · repeat()</div><span class="visual-note">LEARN / PRACTICE / BUILD</span></div>
+            <div class="project-meta"><span>02 / LEARNING JOURNEY</span><span>PYTHON · NUMPY · OOP</span></div><div class="project-title-row"><h3 class="heading-fade">PYTHON NOTES &amp; PRACTICE</h3><span class="project-arrow">↗</span></div><p>A growing record of Python fundamentals, exercises and experiments—from the basics toward AI and machine learning.</p><span class="flip-hint">HOVER TO TURN ↻</span></div>
+          <div class="project-card-face project-card-back"><span class="back-index">02 — LEARNING ARCHIVE</span><h3>From syntax to systems.</h3><p>Variables, functions, collections, OOP, decorators, NumPy, introductory TensorFlow and problem-solving practice.</p><div class="back-tags"><span>PYTHON</span><span>OOP</span><span>NUMPY</span><span>DSA</span></div><span class="back-bottom">VIEW THE REPOSITORY <b>↗</b></span></div>
+        </div></a>
+        <a class="project-card flip-card reveal" href="https://github.com/vishesh-arrays/DocuMind-AI" target="_blank" rel="noreferrer" aria-label="Open DocuMind AI repository on GitHub"><div class="flip-card-inner">
+          <div class="project-card-face project-card-front"><div class="project-visual docu-visual"><div class="docu-window"><div class="window-top"><i></i><i></i><i></i></div><div class="window-lines"><b></b><i></i><i></i><i></i><span></span></div></div><div class="docu-orb"></div><span class="visual-note">ASK · RETRIEVE · UNDERSTAND</span></div>
+            <div class="project-meta"><span>03 / PERSONAL PROJECT</span><span>RAG · LOCAL AI</span></div><div class="project-title-row"><h3 class="heading-fade">DOCUMIND AI</h3><span class="project-arrow">↗</span></div><p>A local-first exploration of retrieval-augmented generation, document search and useful AI workflows.</p><span class="flip-hint">HOVER TO TURN ↻</span></div>
+          <div class="project-card-face project-card-back"><span class="back-index">03 — AI / DOCUMENTS</span><h3>Ask your documents.</h3><p>An ongoing RAG project exploring document ingestion, retrieval, local language models and grounded answers.</p><div class="back-tags"><span>RAG</span><span>PYTHON</span><span>LLM</span><span>LOCAL AI</span></div><span class="back-bottom">VIEW THE REPOSITORY <b>↗</b></span></div>
+        </div></a>
       </div>
     </section>
 
     <section class="playground section-pad" id="playground">
       <div class="section-kicker reveal"><span>03 / THE PLAYGROUND</span><span>INTERESTS & SIDE QUESTS</span></div>
-      <h2 class="section-title reveal">A few tabs<br>always <em>open</em><span class="orange">.</span></h2>
+      <h2 class="section-title heading-fade reveal">A few tabs<br>always <em>open</em><span class="orange">.</span></h2>
       <div class="interest-grid">
-        <div class="interest-item reveal"><span class="interest-no">01</span><h3>Artificial<br>Intelligence</h3><span class="interest-symbol">◎</span><p>Models, machine learning and making tools more useful.</p></div>
-        <div class="interest-item reveal"><span class="interest-no">02</span><h3>Creative<br>Technology</h3><span class="interest-symbol">⌘</span><p>Code as a medium for visuals, interaction and ideas.</p></div>
-        <div class="interest-item reveal"><span class="interest-no">03</span><h3>3D &<br>Environments</h3><span class="interest-symbol">◉</span><p>Digital spaces, materials, light and atmosphere.</p></div>
-        <div class="interest-item reveal"><span class="interest-no">04</span><h3>Motorsport<br>& Machines</h3><span class="interest-symbol">↗</span><p>Racing culture, engineering and mechanical design.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">01</span><h3 class="heading-fade">Artificial<br>Intelligence</h3><span class="interest-symbol">◎</span><p>Models, machine learning and making tools more useful.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">02</span><h3 class="heading-fade">Creative<br>Technology</h3><span class="interest-symbol">⌘</span><p>Code as a medium for visuals, interaction and ideas.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">03</span><h3 class="heading-fade">3D &<br>Environments</h3><span class="interest-symbol">◉</span><p>Digital spaces, materials, light and atmosphere.</p></div>
+        <div class="interest-item reveal"><span class="interest-no">04</span><h3 class="heading-fade">Motorsport<br>& Machines</h3><span class="interest-symbol">↗</span><p>Racing culture, engineering and mechanical design.</p></div>
       </div>
     </section>
 
     <section class="contact section-pad" id="contact">
       <div class="section-kicker reveal"><span>04 / YOUR TURN</span><span>LET'S CONNECT</span></div>
       <p class="contact-overline reveal">HAVE A THOUGHT, IDEA OR JUST WANT TO SAY HI?</p>
-      <h2 class="contact-title reveal">LET'S MAKE<br><span>SOMETHING</span><br>MATTER<span class="orange">.</span></h2>
+      <h2 class="contact-title heading-fade reveal">LET'S MAKE<br><span>SOMETHING</span><br>MATTER<span class="orange">.</span></h2>
       <a class="contact-link magnetic reveal" href="https://github.com/vishesh-arrays" target="_blank" rel="noreferrer">FIND ME ON GITHUB <span>↗</span></a>
       <footer><a class="brand" href="#top">VISHU<span>®</span></a><span>DESIGNED TO KEEP EXPLORING · 2026</span><a href="#top">BACK TO TOP ↑</a></footer>
     </section>
