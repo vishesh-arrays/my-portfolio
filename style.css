@@ -120,3 +120,34 @@ footer{margin-top:130px;padding-top:22px;border-top:1px solid #c9c0ae;display:fl
 @media(max-width:1050px){.project-list-three{grid-template-columns:repeat(2,minmax(0,1fr))}.project-list-three .flip-card{min-height:590px}.project-list-three .flip-card-inner{height:590px}.project-list-three .flip-card:last-child{grid-column:auto;max-width:none}}
 @media(max-width:620px){.project-list-three{grid-template-columns:minmax(0,1fr);gap:34px}.project-list-three .flip-card{min-height:570px}.project-list-three .flip-card-inner{height:570px}.project-card-front .project-visual{height:280px}}
 @media(prefers-reduced-motion:reduce){.card-fluid-pool,.card-fluid-spike,.card-fluid-ring{animation:none}}
+
+
+/* Hero: clean solar-system orbital sculpture (replaces the sphere/crystal artwork) */
+.solar-system{position:absolute;width:min(53vw,690px);height:min(53vw,690px);right:-1%;top:50%;transform:translateY(-50%);z-index:1;pointer-events:none;display:grid;place-items:center;isolation:isolate}
+.solar-glow{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ff9c2830,transparent 68%);filter:blur(22px)}
+.solar-sun{position:absolute;width:17%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff2a0 0,#ffd447 22%,#ff8a1c 57%,#b8320c 100%);box-shadow:0 0 28px #ffb52d99,0 0 95px #ff7b1d55,inset -12px -13px 22px #9e300d66;animation:solarPulse 5s ease-in-out infinite}
+.solar-sun span{position:absolute;inset:-18%;border:1px solid #ffca5970;border-radius:50%;filter:blur(.3px)}
+.solar-orbit{position:absolute;left:50%;top:50%;border:1px solid #e6bd5b66;border-radius:50%;transform:translate(-50%,-50%) rotate(-24deg);animation:solarSpin 24s linear infinite}
+.solar-orbit-one{width:34%;height:20%;animation-duration:11s}
+.solar-orbit-two{width:52%;height:31%;transform:translate(-50%,-50%) rotate(48deg);border-color:#ff7b3d70;animation-duration:17s;animation-direction:reverse}
+.solar-orbit-three{width:72%;height:43%;transform:translate(-50%,-50%) rotate(-52deg);animation-duration:25s}
+.solar-orbit-four{width:94%;height:57%;transform:translate(-50%,-50%) rotate(18deg);animation-duration:34s;animation-direction:reverse;border-color:#d6c27b45}
+.solar-planet{position:absolute;left:50%;top:-5px;width:10px;height:10px;border-radius:50%;display:block;background:linear-gradient(135deg,#fff0a1,#e56b1b 65%,#64200e);box-shadow:0 0 16px #ff9b2b99}
+.planet-two{width:15px;height:15px;top:auto;bottom:8%;background:linear-gradient(135deg,#d7e0d4,#628e8b 70%,#1d3d3c)}
+.planet-three{width:8px;height:8px;left:16%;top:5%;background:#ffd447}
+.planet-four{width:19px;height:19px;left:auto;right:12%;top:12%;background:linear-gradient(135deg,#e9a16a,#9b3e1e 70%,#32130d)}
+.solar-label{position:absolute;right:2%;bottom:9%;font:9px var(--mono);letter-spacing:1.2px;color:#a99b7b}
+@keyframes solarSpin{to{rotate:360deg}}@keyframes solarPulse{50%{transform:scale(1.07);box-shadow:0 0 38px #ffb52dcc,0 0 110px #ff7b1d66,inset -12px -13px 22px #9e300d66}}
+
+/* Hobby section ferrofluid canvas: visual layer only, cards remain clickable and above it */
+.playground{isolation:isolate;overflow:hidden}
+.ferrofluid-bg{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.56}
+.playground>.section-kicker,.playground>.section-title,.playground>.interest-grid{position:relative;z-index:2}
+.interest-grid{position:relative;z-index:2}
+
+/* Swarm cursor: lightweight particle trail following pointer movement */
+#swarm-cursor{position:fixed;inset:0;width:100vw;height:100vh;z-index:49;pointer-events:none}
+@media(max-width:900px){.solar-system{width:65vw;height:65vw;right:-14%;opacity:.76}}
+@media(max-width:620px){.solar-system{width:100vw;height:100vw;right:-35%;top:62%;opacity:.48}.solar-label{display:none}}
+@media(hover:none),(pointer:coarse){#swarm-cursor{display:none}}
+@media(prefers-reduced-motion:reduce){.solar-system *{animation:none!important}}
