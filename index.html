@@ -16,7 +16,7 @@
   <div class="noise" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"></div>
   <div class="cursor" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>\n  <canvas id="swarm-cursor" aria-hidden="true"></canvas>
 
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Vishu home">VISHU<span>®</span></a>
@@ -47,10 +47,14 @@
           <a class="round-link magnetic" href="#work" aria-label="Explore selected work"><span>↓</span></a>
         </div>
       </div>
-      <div class="ferrofluid-stage" role="img" aria-label="Abstract animated ferrofluid sculpture">
-        <div class="fluid-field"></div><div class="fluid-pool"></div>
-        <div class="fluid-spike spike-a"></div><div class="fluid-spike spike-b"></div><div class="fluid-spike spike-c"></div><div class="fluid-spike spike-d"></div>
-        <div class="fluid-orbit"></div><div class="fluid-caption"><span>FIG. 001</span><span>MAGNETIC / FLUID / FORM</span></div>
+      <div class="solar-system" aria-label="Animated miniature solar system">
+        <div class="solar-glow"></div>
+        <div class="solar-orbit solar-orbit-one"><i class="solar-planet planet-one"></i></div>
+        <div class="solar-orbit solar-orbit-two"><i class="solar-planet planet-two"></i></div>
+        <div class="solar-orbit solar-orbit-three"><i class="solar-planet planet-three"></i></div>
+        <div class="solar-orbit solar-orbit-four"><i class="solar-planet planet-four"></i></div>
+        <div class="solar-sun"><span></span></div>
+        <div class="solar-label">A SMALL UNIVERSE / 001</div>
       </div>
       <div class="hero-index"><span>INDIA</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
@@ -102,6 +106,7 @@
     </section>
 
     <section class="playground section-pad" id="playground">
+      <canvas class="ferrofluid-bg" id="hobby-ferrofluid" aria-hidden="true"></canvas>
       <div class="section-kicker reveal"><span>03 / THE PLAYGROUND</span><span>INTERESTS & SIDE QUESTS</span></div>
       <h2 class="section-title heading-fade reveal">A few tabs<br>always <em>open</em><span class="orange">.</span></h2>
       <div class="interest-grid">
