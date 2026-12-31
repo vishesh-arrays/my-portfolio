@@ -61,7 +61,7 @@ if (window.matchMedia("(hover:hover) and (pointer:fine)").matches && !reduceMoti
   });
 }
 
-const artStage = document.querySelector(".art-stage");
+const artStage = document.querySelector(".ferrofluid-stage");
 if (artStage && window.matchMedia("(hover:hover) and (pointer:fine)").matches && !reduceMotion) {
   document.querySelector(".hero")?.addEventListener("pointermove", event => {
     const bounds = event.currentTarget.getBoundingClientRect();
@@ -71,22 +71,6 @@ if (artStage && window.matchMedia("(hover:hover) and (pointer:fine)").matches &&
   });
   document.querySelector(".hero")?.addEventListener("pointerleave", () => {
     artStage.style.transform = "translateY(-46%)";
-  });
-}
-
-if (!reduceMotion && window.matchMedia("(hover:hover) and (pointer:fine)").matches) {
-  document.querySelectorAll(".tilt-card").forEach(card => {
-    card.addEventListener("pointermove", event => {
-      const r = card.getBoundingClientRect();
-      const x = (event.clientX-r.left)/r.width-.5;
-      const y = (event.clientY-r.top)/r.height-.5;
-      const visual = card.querySelector(".project-visual");
-      if(visual) visual.style.transform = `perspective(900px) rotateY(${x*3}deg) rotateX(${-y*3}deg)`;
-    });
-    card.addEventListener("pointerleave", () => {
-      const visual = card.querySelector(".project-visual");
-      if(visual) visual.style.transform = "";
-    });
   });
 }
 
